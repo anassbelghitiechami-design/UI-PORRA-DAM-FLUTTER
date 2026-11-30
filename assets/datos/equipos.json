@@ -1,0 +1,10 @@
+[
+  {"id": 1, "nombre": "Leones de Arena", "iniciales": "LAR", "color": 4291369034},
+  {"id": 2, "nombre": "Halcones del Sur", "iniciales": "HSU", "color": 4282477708},
+  {"id": 3, "nombre": "Tigres Azules", "iniciales": "TAZ", "color": 4280191205},
+  {"id": 4, "nombre": "Lobos del Norte", "iniciales": "LNO", "color": 4284513675},
+  {"id": 5, "nombre": "Águilas Doradas", "iniciales": "ADO", "color": 4294951175},
+  {"id": 6, "nombre": "Toros Bravos", "iniciales": "TBR", "color": 4294198070},
+  {"id": 7, "nombre": "Delfines del Mar", "iniciales": "DMA", "color": 4278238420},
+  {"id": 8, "nombre": "Osos Pardos", "iniciales": "OPA", "color": 4286141768}
+]

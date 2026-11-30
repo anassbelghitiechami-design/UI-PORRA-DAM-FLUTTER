@@ -1,21 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'features/bienvenida/bienvenida.dart';
+import 'app/app.dart';
 
 void main() {
-  runApp(const PorraDamApp());
-}
-
-class PorraDamApp extends StatelessWidget {
-  const PorraDamApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.teal),
-      ),
-      home: const PantallaBienvenida(),
-    );
-  }
+  runApp(const ProviderScope(child: PorraApp()));
 }

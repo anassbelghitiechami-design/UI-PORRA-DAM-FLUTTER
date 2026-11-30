@@ -13,17 +13,15 @@ class MarcadorSelector extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Row(
+      mainAxisSize: MainAxisSize.min,
       children: [
-        Text(
-          '$valor',
-          style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-        ),
         IconButton(
-          icon: const Icon(Icons.keyboard_arrow_down),
+          icon: const Icon(Icons.remove),
           onPressed: valor > 0 ? () => onChanged(valor - 1) : null,
         ),
+        Text('$valor'),
         IconButton(
-          icon: const Icon(Icons.keyboard_arrow_up),
+          icon: const Icon(Icons.add),
           onPressed: () => onChanged(valor + 1),
         ),
       ],
